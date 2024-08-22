@@ -784,9 +784,9 @@
   //#define DEFAULT_BED_KI .023
   //#define DEFAULT_BED_KD 305.4
   // CoreMax 300 Pro
-  #define DEFAULT_BED_KP 75.38
-  #define DEFAULT_BED_KI 13.86
-  #define DEFAULT_BED_KD 273.36
+  #define DEFAULT_BED_KP 161.12
+  #define DEFAULT_BED_KI 31.47
+  #define DEFAULT_BED_KD 549.95
 
   // FIND YOUR OWN: "M303 E-1 C8 S90" to run autotune on the bed at 90 degreesC for 8 cycles.
 #else
