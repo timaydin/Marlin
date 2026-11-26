@@ -112,6 +112,9 @@ void GcodeSuite::G92() {
               current_position[i] = v;                            // ...set Current Position directly (like Marlin 1.0)
             #endif
           }
+  
+          set_axis_is_at_home((AxisEnum)i);
+          sync_plan_position();
         }
       }
       break;
